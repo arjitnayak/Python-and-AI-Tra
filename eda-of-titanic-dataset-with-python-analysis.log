@@ -1,0 +1,17 @@
+[{
+  "data": "[NbConvertApp] Converting notebook script.ipynb to html\n",
+  "stream_name": "stderr",
+  "time": 3.217703818983864
+},{
+  "data": "[NbConvertApp] Executing notebook with kernel: python3\n",
+  "stream_name": "stderr",
+  "time": 3.267935282026883
+},{
+  "data": "[NbConvertApp] Support files will be in __results___files/\n[NbConvertApp] Making directory __results___files\n[NbConvertApp] Making directory __results___files\n",
+  "stream_name": "stderr",
+  "time": 10.099899092980195
+},{
+  "data": "[NbConvertApp] Making directory __results___files\n[NbConvertApp] Making directory __results___files\n[NbConvertApp] Making directory __results___files\n[NbConvertApp] Making directory __results___files\n[NbConvertApp] Making directory __results___files\n[NbConvertApp] Making directory __results___files\n[NbConvertApp] Writing 325947 bytes to __results__.html\n",
+  "stream_name": "stderr",
+  "time": 10.134608834981918
+}]
